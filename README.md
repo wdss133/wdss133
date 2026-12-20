@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wdss133/wdss133/output/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/wdss133/wdss133/output/hero-light.svg" alt="Embedded networking and edge delivery" width="100%">
+  <img src="https://raw.githubusercontent.com/wdss133/wdss133/output/hero-light.svg" alt="嵌入式网络与边缘交付" width="100%">
 </picture>
 
 <p>
